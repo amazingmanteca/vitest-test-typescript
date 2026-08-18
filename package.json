@@ -1,0 +1,26 @@
+{
+  "name": "vitest-test-typescript",
+  "version": "1.0.0",
+  "description": "tests vitest typescript clase 18-08-26 paradigmas 2",
+  "main": "index.js",
+  
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amazingmanteca/vitest-test-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amazingmanteca/vitest-test-typescript/issues"
+  },
+  "homepage": "https://github.com/amazingmanteca/vitest-test-typescript#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.11"
+  }
+}
