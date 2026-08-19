@@ -4,4 +4,5 @@ export class Materia {
     public anio: number,
     public carrera: string
   ) {}
+  
 }
