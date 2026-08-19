@@ -3,7 +3,7 @@ export class Profesor extends Persona
 {
   constructor(
     nombre: string,
-    legajo: number
+    legajo: string,
   ) {super(nombre, legajo)}
   
 }

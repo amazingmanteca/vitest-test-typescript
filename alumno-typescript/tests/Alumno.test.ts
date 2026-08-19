@@ -10,13 +10,13 @@ describe("Alumno", () => {
   });
 
   test("un alumno de 25 años debe ser mayor de edad", () => {
-    const alumno = new Alumno("Ana", 25, 1233);
+    const alumno = new Alumno("Ana", 25, "1233");
 
     expect(alumno.esMayorDeEdad()).toBe(true);
   });
 
   test("un alumno de 17 años no debe ser mayor de edad", () => {
-    const alumno = new Alumno("Pedro", 17, 1200);
+    const alumno = new Alumno("Pedro", 17, "1200");
 
     expect(alumno.esMayorDeEdad()).toBe(false);
   });
