@@ -1,16 +1,16 @@
-export class Alumno {
-  
-  public legajo: string;
-
+import { Persona } from "./Persona";
+export class Alumno extends Persona {
   constructor(
-    public nombre: string,
-    public edad: number,
+    nombre: string,
+    legajo: number,
+    public edad: number
     
-) {}
+  ) {super(nombre, legajo)}
+  
 
+   
   esMayorDeEdad(): boolean {
     return this.edad >= 18;
   
   }
-  
 }

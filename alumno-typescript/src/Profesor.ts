@@ -1,9 +1,9 @@
-export class Profesor {
+import {Persona} from "./Persona";
+export class Profesor extends Persona 
+{
   constructor(
-    public nombre: string,
-    public legajo: number
-  ) {}
-  profesorDeCatedra(): Profesor {   
-    return new Profesor(this.nombre, this.legajo);
-  }
+    nombre: string,
+    legajo: number
+  ) {super(nombre, legajo)}
+  
 }
