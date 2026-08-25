@@ -4,6 +4,9 @@ export class Profesor extends Persona
   constructor(
     nombre: string,
     legajo: string,
-  ) {super(nombre, legajo)}
+  ) {
+    super(nombre, legajo, "Profesor"); 
+    this.tipo = "Profesor"
+  }
   
 }
